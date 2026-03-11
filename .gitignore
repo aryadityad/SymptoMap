@@ -1,0 +1,30 @@
+# node
+node_modules/
+dist/
+*.local
+
+# env
+.env
+.env.*
+
+# backend
+backend/__pycache__/
+backend/*.pyc
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# logs
+*.log
+npm-debug.log*
